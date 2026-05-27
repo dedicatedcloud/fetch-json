@@ -1,7 +1,7 @@
 interface Env {}
 export default {
 	async fetch(request, env, ctx): Promise<Response> {
-		const url = "https://jsonplaceholder.typicode.com/todos/1";
+		const url = "https://www.thegazette.co.uk/notice/5142778/data.json?view=linked-data";
 
 		// gatherResponse returns both content-type & response body as a string
 		async function gatherResponse(response) {
